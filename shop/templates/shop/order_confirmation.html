@@ -1,0 +1,15 @@
+<html>
+  <body>
+    <p>Hi {{ order.customer_name }},</p>
+    <p>Thank you for your order!</p>
+    <p><strong>Order ID:</strong> {{ order.pk }}<br>
+       <strong>Total Amount:</strong> ₹{{ order.total_amount }}</p>
+    <h5>Items</h5>
+    <ul>
+      {% for item in order.items.all %}
+        <li>{{ item.product.name }} x {{ item.quantity }} = ₹{{ item.line_total }}</li>
+      {% endfor %}
+    </ul>
+    <p>Regards,<br>EcomDemo Team</p>
+  </body>
+</html>

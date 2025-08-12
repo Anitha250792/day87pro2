@@ -1,0 +1,22 @@
+[
+  {
+    "model": "shop.product",
+    "pk": 1,
+    "fields": {
+      "name": "T-Shirt",
+      "description": "Comfortable cotton tee",
+      "price": "499.00",
+      "stock": 50
+    }
+  },
+  {
+    "model": "shop.product",
+    "pk": 2,
+    "fields": {
+      "name": "Mug",
+      "description": "Ceramic mug",
+      "price": "249.00",
+      "stock": 100
+    }
+  }
+]

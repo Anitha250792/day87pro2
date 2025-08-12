@@ -1,0 +1,9 @@
+- name: T-Shirt
+  description: Comfortable cotton tee
+  price: "499.00"
+  stock: 50
+
+- name: Mug
+  description: Ceramic mug
+  price: "249.00"
+  stock: 100

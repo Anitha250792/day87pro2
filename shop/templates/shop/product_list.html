@@ -1,0 +1,21 @@
+{% extends 'shop/base.html' %}
+{% block title %}Products{% endblock %}
+{% block content %}
+<h1>Products</h1>
+<div class="row">
+  {% for p in products %}
+  <div class="col-md-4 mb-3">
+    <div class="card h-100">
+      <div class="card-body">
+        <h5 class="card-title">{{ p.name }}</h5>
+        <p class="card-text">{{ p.description|linebreaksbr }}</p>
+        <p class="fw-bold">₹{{ p.price }}</p>
+        <a href="{% url 'shop:order_create' %}?product={{ p.id }}" class="btn btn-primary">Buy</a>
+      </div>
+    </div>
+  </div>
+  {% empty %}
+    <p>No products yet. Add via admin.</p>
+  {% endfor %}
+</div>
+{% endblock %}
